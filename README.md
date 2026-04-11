@@ -1,4 +1,4 @@
-# Customer Registry — Full Stack Application
+# Customer Registry
 
 A full-stack customer management application built as a monorepo.  
 **Backend:** Spring Boot 3 REST API with H2 in-memory persistence  
