@@ -35,13 +35,6 @@ export async function createCustomer(payload: CreateCustomerPayload): Promise<Cu
     body: JSON.stringify(payload),
   })
   if (!response.ok) {
-    const errorBody = await response.text()
-    console.error('Create customer error:', {
-      status: response.status,
-      statusText: response.statusText,
-      body: errorBody,
-      payload,
-    })
     throw new Error(`Failed to create customer: ${response.status} ${response.statusText}`)
   }
   return response.json() as Promise<Customer>

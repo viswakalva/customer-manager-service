@@ -18,11 +18,3 @@ export function formatDate(dateStr: string | undefined | null): string {
   }
 }
 
-export function maskSSN(ssn: string | undefined | null): string {
-  if (!ssn) return '—'
-  const digits = ssn.replace(/\D/g, '')
-  if (digits.length === 9) {
-    return `***-**-${digits.slice(-4)}`
-  }
-  return `***-**-${ssn.slice(-4)}`
-}

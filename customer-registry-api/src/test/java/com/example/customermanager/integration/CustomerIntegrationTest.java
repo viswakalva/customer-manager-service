@@ -15,6 +15,7 @@ import org.springframework.transaction.annotation.Transactional;
 
 import java.time.LocalDate;
 
+import static org.assertj.core.api.Assertions.assertThat;
 import static org.hamcrest.Matchers.*;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.*;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.*;
@@ -81,7 +82,7 @@ class CustomerIntegrationTest {
                 .andExpect(status().isCreated());
 
         long countAfter = customerRepository.count();
-        assert countAfter == countBefore + 1;
+        assertThat(countAfter).isEqualTo(countBefore + 1);
     }
 
     @Test

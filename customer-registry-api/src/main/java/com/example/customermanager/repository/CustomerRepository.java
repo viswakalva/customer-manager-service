@@ -10,6 +10,4 @@ import java.util.List;
 public interface CustomerRepository extends JpaRepository<Customer, String> {
 
     List<Customer> findAllByOrderByCreatedAtDesc();
-
-    boolean existsByFirstNameIgnoreCaseAndLastNameIgnoreCase(String firstName, String lastName);
 }

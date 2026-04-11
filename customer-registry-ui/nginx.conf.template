@@ -8,8 +8,8 @@ server {
     gzip_comp_level 6;
     gzip_types text/plain text/css application/json application/javascript text/xml application/xml text/javascript;
 
-    # Proxy consumer API calls — strip /consumer-api prefix before forwarding
-    location /consumer-api/ {
+    # Proxy API calls to the backend
+    location /api/ {
         proxy_pass ${CONSUMER_API_URL};
         proxy_http_version 1.1;
         proxy_set_header Host $host;
