@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colors */
+  --color-ca-indigo: #0C283A;
+  --color-ca-orange: #F5A623;
+  --color-ca-orange-dark: #d4891a;
+  --color-ca-error: #ef4444;
+  --color-link: #1a4f8a;
+
+  /* Shimmer animation for skeletons */
+  --animate-shimmer: shimmer 1.5s linear infinite;
+}
+
+@keyframes shimmer {
+  from {
+    background-position: -200% 0;
+  }
+  to {
+    background-position: 200% 0;
+  }
+}
+
+/* Custom utility for skeleton shimmer */
+@utility shimmer-bg {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e4e4e4 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s linear infinite;
+}
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    @apply bg-gray-50 text-gray-900 antialiased;
+    min-height: 100vh;
+  }
+
+  a {
+    color: #1a4f8a;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}

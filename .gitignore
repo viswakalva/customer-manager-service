@@ -1,0 +1,12 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Backend build output
+customer-registry-api/target/
+
+# Frontend
+customer-registry-ui/node_modules/
+customer-registry-ui/dist/
+customer-registry-ui/*.tsbuildinfo
